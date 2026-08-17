@@ -1,0 +1,31 @@
+# Python virtual environment
+backend/.venv/
+
+# Uploaded documents
+backend/uploads/
+
+# Generated metadata
+backend/metadata.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+*.env
+
+# Node modules
+frontend/node_modules/
+node_modules/
+
+# Build files
+frontend/dist/
+dist/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
