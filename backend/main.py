@@ -33,7 +33,7 @@ app.add_middleware(
 )
 
 BASE_DIR = Path(__file__).resolve().parent
-POPPLER_PATH = r"C:\poppler-26.02.0\Library\bin"
+POPPLER_PATH = None
 UPLOAD_FOLDER = BASE_DIR / "uploads"
 ORIGINAL_FOLDER = UPLOAD_FOLDER / "original"
 PROCESSED_FOLDER = UPLOAD_FOLDER / "processed"
